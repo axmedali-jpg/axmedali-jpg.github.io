@@ -424,7 +424,7 @@
         </div>
         <div class="proj-body">
           <h3>Python Project</h3>
-          <p>A Python project showing my programming and problem-solving skills. Replace this text with what it does and the problem it solves.</p>
+          <p>A Python project showing my programming and problem-solving skills. This project is a Guess the Number game. It uses for loops, variables, and if-elif-else statements to force a user to guess. number 0-20. A class project utilizing basic python skills.</p>
           <div class="chips"><span class="chip">Python</span></div>
           <a href="https://github.com/axmedali-jpg" target="_blank" rel="noopener noreferrer" style="margin-top:16px;font-weight:600;color:var(--navy);border-bottom:2px solid var(--gold);align-self:flex-start">View on GitHub &rarr;</a>
         </div>
